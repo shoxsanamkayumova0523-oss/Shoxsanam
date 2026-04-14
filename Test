@@ -1,0 +1,105 @@
+{
+  "mavzu": "Nafosat va estetik tarbiya",
+  "savollar": [
+    {
+      "savol": "Estetik tarbiya nima?",
+      "variantlar": [
+        "Jismoniy rivojlanish jarayoni",
+        "Go‘zallikni anglash va yaratish qobiliyatini shakllantirish",
+        "Faqat musiqa o‘rganish",
+        "Matematika bilimlarini oshirish"
+      ],
+      "javob": "Go‘zallikni anglash va yaratish qobiliyatini shakllantirish"
+    },
+    {
+      "savol": "Estetik tarbiyaning asosiy maqsadi nima?",
+      "variantlar": [
+        "Pul topish",
+        "Kasb o‘rgatish",
+        "Go‘zallikni his qilish va baholashni rivojlantirish",
+        "Sport bilan shug‘ullanish"
+      ],
+      "javob": "Go‘zallikni his qilish va baholashni rivojlantirish"
+    },
+    {
+      "savol": "Nafosat tushunchasi nimani bildiradi?",
+      "variantlar": [
+        "Qattiqqo‘llik",
+        "Noziklik va go‘zallik",
+        "Tezlik",
+        "Kuchlilik"
+      ],
+      "javob": "Noziklik va go‘zallik"
+    },
+    {
+      "savol": "Quyidagilardan qaysi biri estetik tarbiya vositasidir?",
+      "variantlar": [
+        "San’at",
+        "Jazo",
+        "Nazorat ishlari",
+        "Imtihon"
+      ],
+      "javob": "San’at"
+    },
+    {
+      "savol": "Musiqa darslarida estetik tarbiya qanday amalga oshiriladi?",
+      "variantlar": [
+        "Faqat yozma ish orqali",
+        "Tinglash, kuylash va ijodiy faoliyat orqali",
+        "Faqat test orqali",
+        "Faqat baholash orqali"
+      ],
+      "javob": "Tinglash, kuylash va ijodiy faoliyat orqali"
+    },
+    {
+      "savol": "Estetik did nima?",
+      "variantlar": [
+        "Ovqat tanlash",
+        "Go‘zallikni baholay olish qobiliyati",
+        "Kitob o‘qish",
+        "Sport qilish"
+      ],
+      "javob": "Go‘zallikni baholay olish qobiliyati"
+    },
+    {
+      "savol": "Estetik tarbiyaning natijasi nima?",
+      "variantlar": [
+        "Boylik",
+        "Estetik madaniyat",
+        "Lavozim",
+        "Kuch"
+      ],
+      "javob": "Estetik madaniyat"
+    },
+    {
+      "savol": "Quyidagilardan qaysi biri estetik faoliyatga kiradi?",
+      "variantlar": [
+        "Hisoblash",
+        "Rasm chizish",
+        "Yugurish",
+        "Yozish"
+      ],
+      "javob": "Rasm chizish"
+    },
+    {
+      "savol": "Estetik idrok nima?",
+      "variantlar": [
+        "Ko‘rmaslik",
+        "Go‘zallikni sezish",
+        "Yodlash",
+        "Hisoblash"
+      ],
+      "javob": "Go‘zallikni sezish"
+    },
+    {
+      "savol": "Estetik tarbiya qaysi sohalar bilan bog‘liq?",
+      "variantlar": [
+        "San’at va hayot",
+        "Faqat matematika",
+        "Faqat sport",
+        "Faqat texnika"
+      ],
+      "javob": "San’at va hayot"
+    }
+  ]
+}
